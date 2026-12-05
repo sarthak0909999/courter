@@ -258,8 +258,9 @@ html.intro-shown .hero-content [data-reveal], html.intro-shown .scroll-cue { tra
   .rail-hint { display: none; }
   .bride-card { flex-basis: 72vw; }
   .hero h1 { letter-spacing: .1em; }
-  /* portrait hero crop — keep the bride’s face and outfit in frame */
-  .hero-media img { object-position: 50% 22%; transform: none !important; }
+  /* portrait hero crop — serve the dedicated mobile image, bride fully in frame */
+  .hero-media { inset: 0; }
+  .hero-media img { object-position: 50% 30%; transform: none !important; }
   .hero-content { width: auto; margin: 0 auto 8vh; padding: 0 var(--gutter); text-align: center; }
   .hero-content .eyebrow { margin-bottom: 14px; }
   .footer-grid { gap: 40px 24px; }
